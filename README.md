@@ -34,17 +34,18 @@ The device implements two main categories of functions:
 
 ### **1. Block Diagram**
 ![Block Diagram](./Picture/Block_Diagram.png)
+
 ### **2. Schematics:**
 ![Schematics](./Schematic_module/Schematics_all.jpg) 
 
 ### **3. Device:**
 **Board-side**
-![Board](./Picture/Board(1).jpg)
+![Board](./Picture/Board (1).jpg)
 
 ### **5. Operation:** 
 
 **Main menu after start the device and connect to the OBD-II target**
-![Main Menu](./fig/Mainmenu.jpg)
+![Main Menu](./Picture/Mainmenu.jpg)
 
 **Live Data feature**
 ![Live data](./Picture/Live_Data_1.jpg)
@@ -58,5 +59,3 @@ The device implements two main categories of functions:
 **VIN checking feature**
 ![VIN check](./Picture/VIN_Code.jpg)
 
-* **Lê Huỳnh Đức and Nguyễn Văn Xuân Thành**
-@HCMUTE - 2025
