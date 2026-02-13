@@ -1,0 +1,15 @@
+../Core/Src/UI.c:24:6:printValueWithUnit	64	static
+../Core/Src/UI.c:35:6:showData	8	static
+../Core/Src/UI.c:60:6:ShowReadDataScreen	24	static
+../Core/Src/UI.c:99:6:ShowDTCReadingScreen	24	static
+../Core/Src/UI.c:107:6:ShowDTCCheckScreen	56	static
+../Core/Src/UI.c:129:6:ShowVINReadingScreen	24	static
+../Core/Src/UI.c:138:6:ShowVINScreen	56	static
+../Core/Src/UI.c:149:6:ShowLoggingScreen	24	static
+../Core/Src/UI.c:158:6:ShowConnectingScreen	24	static
+../Core/Src/UI.c:164:6:ShowMainMenu	32	static
+../Core/Src/UI.c:184:6:display_init	8	static
+../Core/Src/UI.c:192:6:ShowInitScreen	24	static
+../Core/Src/UI.c:207:6:printNumber	56	static
+../Core/Src/UI.c:233:6:printTime	48	static
+../Core/Src/UI.c:248:6:DecodeDTC	24	static
